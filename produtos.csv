@@ -1,0 +1,321 @@
+id_produto;nome_produto;categoria;preco_unitario;custo_unitario
+101;Cafeteira Eletrica 1L;Eletroportateis;R$ 189,90;R$ 112,00
+102;Chaleira Inox 1.8L;Eletroportateis;R$ 129,00;R$ 74,50
+103;Conjunto de Panelas 5 Pecas;Utilidades Domesticas;R$ 349,00;R$ 205,00
+104;Garrafa Termica 1L;Utilidades Domesticas;R$ 89,90;R$ 48,00
+105;Mouse Sem Fio Ergonomico;Informatica;R$ 79,90;R$ 41,00
+106;Teclado Mecanico Compacto;Informatica;R$ 219,00;R$ 128,00
+107;Mochila Executiva Impermeavel;Acessorios;R$ 159,90;R$ 88,00
+108;Luminaria LED de Mesa;Iluminacao;R$ 94,90;R$ 51,00
+109;Liquidificador Portatil;Eletroportateis;R$ 139,90;R$ 79,00
+110;Organizador de Cabos Modular;Informatica;R$ 49,90;R$ 22,50
+111;Luminaria Clip Leitura Branco V3;Iluminacao;R$ 123,07;R$ 72,14
+112;Luminaria Solar Jardim Master;Iluminacao;R$ 459,90;R$ 222,97
+113;Panela Eletrica de Arroz Master XL;Eletroportateis;R$ 370,23;R$ 225,98
+114;Relogio Digital Esportivo Duo V1;Acessorios;R$ 291,39;R$ 170,93
+115;Carregador GaN 65W Max Mini;Informatica;R$ 161,01;R$ 99,38
+116;Pasta Executiva Notebook Office;Acessorios;R$ 389,54;R$ 197,45
+117;Pochete Esportiva Impermeavel Office V4;Acessorios;R$ 210,10;R$ 105,98
+118;Alicate Universal Isolado Standard XL;Ferramentas;R$ 537,22;R$ 269,81
+119;SSD Externo Portatil Eco;Informatica;R$ 199,24;R$ 111,43
+120;Adaptador HDMI 4K Premium V3;Informatica;R$ 84,76;R$ 44,87
+121;Relogio Digital Esportivo Home 2026;Acessorios;R$ 530,68;R$ 336,13
+122;Cabo Rede Cat6 Standard XL;Informatica;R$ 132,66;R$ 67,27
+123;Arandela Parede Minimalista Smart V5;Iluminacao;R$ 291,05;R$ 144,16
+124;Oculos Sol Polarizado Office 2026;Acessorios;R$ 145,70;R$ 78,68
+125;Torradeira Inox Smart Serie A;Eletroportateis;R$ 489,30;R$ 289,29
+126;Pasta Executiva Notebook Eco V1;Acessorios;R$ 471,19;R$ 260,69
+127;Microfone Condensador USB 2.0 Mini;Informatica;R$ 223,36;R$ 122,42
+128;Lanterna Tatica Recarregavel Compacto XL;Iluminacao;R$ 319,81;R$ 157,51
+129;Arandela Parede Minimalista Eco V5;Iluminacao;R$ 459,94;R$ 269,50
+130;Refletor LED Externo Preto;Iluminacao;R$ 237,76;R$ 146,25
+131;SSD Externo Portatil 2.0 2026;Informatica;R$ 137,41;R$ 77,85
+132;Fita LED RGB 5m Plus V1;Iluminacao;R$ 105,47;R$ 56,60
+133;Oculos Sol Polarizado Office 2026;Acessorios;R$ 347,12;R$ 197,04
+134;Cabo Rede Cat6 Slim 2026;Informatica;R$ 237,27;R$ 138,76
+135;Cabo Rede Cat6 Slim V9;Informatica;R$ 461,47;R$ 263,27
+136;Pistola Cola Quente Max Mini;Ferramentas;R$ 455,01;R$ 246,90
+137;Kit Chaves Precisao 32 Pecas Home Serie A;Ferramentas;R$ 193,35;R$ 122,35
+138;Jogo Brocas Titaneo Pro V8;Ferramentas;R$ 171,65;R$ 101,52
+139;Painel LED Plafon Premium Serie B;Iluminacao;R$ 61,35;R$ 34,46
+140;Luminaria Clip Leitura Standard Serie A;Iluminacao;R$ 433,82;R$ 236,27
+141;Maleta Ferramentas 60 Pecas Plus V2;Ferramentas;R$ 133,15;R$ 73,90
+142;Necessaire Organizadora Home Serie B;Acessorios;R$ 139,90;R$ 79,09
+143;Arandela Parede Minimalista Standard Serie B;Iluminacao;R$ 66,97;R$ 33,72
+144;Tabua de Corte Bambu Slim V8;Utilidades Domesticas;R$ 305,52;R$ 162,95
+145;Conjunto de Facas Chef Eco XL;Utilidades Domesticas;R$ 316,23;R$ 188,12
+146;Jogo Brocas Titaneo Duo Serie B;Ferramentas;R$ 171,05;R$ 96,18
+147;Forma de Bolo Silicone Eco V5;Utilidades Domesticas;R$ 150,71;R$ 97,27
+148;Mousepad Gamer Extra Grande Silver 2026;Informatica;R$ 390,37;R$ 219,83
+149;Capa Protetora Tablet Eco Serie B;Acessorios;R$ 175,73;R$ 87,99
+150;Multimetro Digital Edition V7;Ferramentas;R$ 456,36;R$ 293,11
+151;Forma de Bolo Silicone Plus XL;Utilidades Domesticas;R$ 526,89;R$ 259,99
+152;Suporte Celular Veicular Ultra Serie B;Acessorios;R$ 281,63;R$ 144,86
+153;Spot LED Embutir Eco V5;Iluminacao;R$ 105,60;R$ 61,74
+154;Lampada Inteligente Wi-Fi Premium;Iluminacao;R$ 379,86;R$ 216,63
+155;Maleta Ferramentas 60 Pecas Plus;Ferramentas;R$ 247,75;R$ 149,13
+156;Panela Eletrica de Arroz Preto V1;Eletroportateis;R$ 531,63;R$ 343,56
+157;Lixeira Inox Pedal Duo Mini;Utilidades Domesticas;R$ 280,79;R$ 144,30
+158;Teclado Sem Fio Slim Max Serie B;Informatica;R$ 65,37;R$ 39,92
+159;Pistola Cola Quente Premium V9;Ferramentas;R$ 415,32;R$ 259,39
+160;Batedeira Planetaria Home 2026;Eletroportateis;R$ 515,87;R$ 250,80
+161;Pochete Esportiva Impermeavel Branco Serie B;Acessorios;R$ 530,40;R$ 338,09
+162;Air Fryer Digital Max V2;Eletroportateis;R$ 513,05;R$ 275,49
+163;Suporte Celular Veicular Eco Serie A;Acessorios;R$ 289,26;R$ 185,00
+164;Arandela Parede Minimalista Ultra 2026;Iluminacao;R$ 451,44;R$ 242,07
+165;Serra Tico-Tico Duo V5;Ferramentas;R$ 404,98;R$ 195,36
+166;Mousepad Gamer Extra Grande Master Serie B;Informatica;R$ 424,90;R$ 216,63
+167;Martelo Unha Cabo Fibra Home Serie A;Ferramentas;R$ 203,78;R$ 111,70
+168;Batedeira Planetaria Preto V8;Eletroportateis;R$ 201,55;R$ 105,24
+169;Base Cooler Notebook Premium Mini;Informatica;R$ 423,08;R$ 271,70
+170;Cabo Rede Cat6 Standard Serie A;Informatica;R$ 40,79;R$ 24,11
+171;Maleta Ferramentas 60 Pecas Plus V2;Ferramentas;R$ 274,58;R$ 139,25
+172;Multimetro Digital Silver XL;Ferramentas;R$ 390,40;R$ 229,78
+173;Teclado Sem Fio Slim Classic 2026;Informatica;R$ 147,75;R$ 74,27
+174;Conjunto de Facas Chef Standard V6;Utilidades Domesticas;R$ 249,06;R$ 142,80
+175;Oculos Sol Polarizado Gold 2026;Acessorios;R$ 427,26;R$ 254,50
+176;Refletor LED Externo Turbo Mini;Iluminacao;R$ 306,91;R$ 166,19
+177;Refletor LED Externo Plus V9;Iluminacao;R$ 499,89;R$ 257,13
+178;Abajur Moderno Tecido Branco XL;Iluminacao;R$ 474,96;R$ 263,66
+179;Maleta Ferramentas 60 Pecas Silver Serie A;Ferramentas;R$ 286,65;R$ 181,40
+180;Bolsa Termica Fit Office V3;Acessorios;R$ 299,22;R$ 166,86
+181;Mini Processador Office Serie B;Eletroportateis;R$ 450,46;R$ 271,61
+182;Pasta Executiva Notebook Pro Serie B;Acessorios;R$ 147,12;R$ 72,44
+183;Capa Protetora Tablet Silver V2;Acessorios;R$ 313,60;R$ 153,74
+184;Ventilador de Mesa Plus XL;Eletroportateis;R$ 245,47;R$ 149,91
+185;Lanterna Inspecao LED Duo Mini;Ferramentas;R$ 227,75;R$ 143,83
+186;Cinto Social Dupla Face Edition V2;Acessorios;R$ 386,51;R$ 229,01
+187;Abajur Moderno Tecido Duo XL;Iluminacao;R$ 96,00;R$ 62,28
+188;Oculos Sol Polarizado Preto Serie B;Acessorios;R$ 538,94;R$ 335,18
+189;Torradeira Inox Office V9;Eletroportateis;R$ 253,33;R$ 137,93
+190;Frigideira Antiaderente Office XL;Utilidades Domesticas;R$ 114,79;R$ 58,78
+191;Kit Chaves Precisao 32 Pecas Plus Serie B;Ferramentas;R$ 250,81;R$ 153,05
+192;Mixer Vertical Compacto V2;Eletroportateis;R$ 86,86;R$ 42,19
+193;Luminaria Clip Leitura Silver;Iluminacao;R$ 160,94;R$ 78,46
+194;Carteira Couro Slim Eco 2026;Acessorios;R$ 423,41;R$ 259,10
+195;Tabua de Corte Bambu Max V4;Utilidades Domesticas;R$ 455,03;R$ 275,00
+196;Cabo Rede Cat6 Classic Serie B;Informatica;R$ 456,37;R$ 237,44
+197;Balanca Digital Cozinha Turbo 2026;Utilidades Domesticas;R$ 247,88;R$ 130,58
+198;Painel LED Plafon Standard V3;Iluminacao;R$ 357,29;R$ 197,45
+199;Bolsa Termica Fit 2.0 Serie B;Acessorios;R$ 380,64;R$ 233,56
+200;Microfone Condensador USB Home Mini;Informatica;R$ 111,75;R$ 60,79
+201;Arandela Parede Minimalista Premium V4;Iluminacao;R$ 189,78;R$ 113,92
+202;Bolsa Termica Fit Eco Mini;Acessorios;R$ 533,31;R$ 306,51
+203;Lixeira Inox Pedal Premium XL;Utilidades Domesticas;R$ 139,62;R$ 82,37
+204;Capa Protetora Tablet Lite V9;Acessorios;R$ 408,06;R$ 209,08
+205;Base Cooler Notebook Gold Serie A;Informatica;R$ 345,40;R$ 217,09
+206;Marmita Termica Dupla Standard Serie B;Utilidades Domesticas;R$ 322,71;R$ 181,20
+207;Mousepad Gamer Extra Grande Pro V4;Informatica;R$ 517,54;R$ 333,06
+208;Cafeteira Expresso Smart 2026;Eletroportateis;R$ 393,15;R$ 235,75
+209;Carteira Couro Slim Eco XL;Acessorios;R$ 434,29;R$ 236,56
+210;Luminaria Clip Leitura 2.0 V5;Iluminacao;R$ 169,60;R$ 96,19
+211;Pochete Esportiva Impermeavel Inox Serie B;Acessorios;R$ 276,69;R$ 172,31
+212;Jarra de Vidro Slim Mini;Utilidades Domesticas;R$ 58,44;R$ 36,64
+213;Trena Laser Digital Pro V5;Ferramentas;R$ 319,86;R$ 185,29
+214;Martelo Unha Cabo Fibra Max 2026;Ferramentas;R$ 135,94;R$ 70,57
+215;Lampada Inteligente Wi-Fi Smart Serie A;Iluminacao;R$ 372,02;R$ 221,88
+216;Adaptador HDMI 4K Standard V8;Informatica;R$ 272,23;R$ 164,58
+217;Hub USB-C 7 Portas Preto Serie B;Informatica;R$ 316,37;R$ 161,76
+218;Luminaria Clip Leitura Plus Serie A;Iluminacao;R$ 52,32;R$ 32,64
+219;Parafusadeira Sem Fio 12V Pro V7;Ferramentas;R$ 105,71;R$ 62,07
+220;Cafeteira Expresso Preto;Eletroportateis;R$ 147,54;R$ 82,26
+221;Espremedor de Frutas Duo Serie B;Eletroportateis;R$ 515,86;R$ 327,66
+222;Serra Tico-Tico Pro V1;Ferramentas;R$ 308,99;R$ 169,92
+223;Mini Processador Standard XL;Eletroportateis;R$ 310,81;R$ 164,34
+224;Pendente Industrial Metal Gold Mini;Iluminacao;R$ 450,08;R$ 285,65
+225;Sanduicheira Grill Turbo V3;Eletroportateis;R$ 159,00;R$ 93,07
+226;Teclado Sem Fio Slim Ultra Mini;Informatica;R$ 75,59;R$ 48,61
+227;Relogio Digital Esportivo Premium Serie B;Acessorios;R$ 151,22;R$ 90,17
+228;Panela Eletrica de Arroz Duo V1;Eletroportateis;R$ 83,05;R$ 45,22
+229;Arandela Parede Minimalista Plus Serie B;Iluminacao;R$ 39,77;R$ 20,25
+230;Cinto Social Dupla Face Duo XL;Acessorios;R$ 326,32;R$ 204,23
+231;Mini Processador Plus V4;Eletroportateis;R$ 143,78;R$ 90,23
+232;Arandela Parede Minimalista Ultra;Iluminacao;R$ 510,84;R$ 304,64
+233;SSD Externo Portatil Master Serie B;Informatica;R$ 51,84;R$ 33,07
+234;Headset USB Noise Cancel Compacto V3;Informatica;R$ 422,31;R$ 253,88
+235;Mala de Bordo Rigida Max 2026;Acessorios;R$ 325,34;R$ 187,51
+236;Suporte Celular Veicular Eco XL;Acessorios;R$ 232,58;R$ 140,89
+237;Lanterna Inspecao LED Lite V9;Ferramentas;R$ 418,81;R$ 225,65
+238;Ferro a Vapor Premium;Eletroportateis;R$ 210,31;R$ 128,44
+239;Ring Light Mesa 10 Pol Slim;Iluminacao;R$ 361,47;R$ 221,65
+240;Pochete Esportiva Impermeavel Premium V6;Acessorios;R$ 319,71;R$ 173,87
+241;Balanca Digital Cozinha Master Serie B;Utilidades Domesticas;R$ 230,64;R$ 140,98
+242;Suporte Articulado Monitor Silver;Informatica;R$ 77,15;R$ 39,05
+243;Jogo Brocas Titaneo Preto V7;Ferramentas;R$ 197,99;R$ 98,62
+244;Torradeira Inox Office XL;Eletroportateis;R$ 426,99;R$ 212,38
+245;Batedeira Planetaria Home Mini;Eletroportateis;R$ 321,75;R$ 182,47
+246;Air Fryer Digital Lite V6;Eletroportateis;R$ 320,32;R$ 186,26
+247;Base Cooler Notebook Pro XL;Informatica;R$ 248,01;R$ 151,90
+248;Multimetro Digital Premium Serie A;Ferramentas;R$ 303,27;R$ 180,90
+249;Escorredor de Loucas Inox Ultra V5;Utilidades Domesticas;R$ 173,13;R$ 87,40
+250;Lixeira Inox Pedal Ultra Mini;Utilidades Domesticas;R$ 189,27;R$ 116,03
+251;Mousepad Gamer Extra Grande Premium Serie B;Informatica;R$ 356,79;R$ 207,28
+252;Conjunto de Facas Chef Inox V3;Utilidades Domesticas;R$ 191,80;R$ 123,00
+253;Cabo Rede Cat6 Edition XL;Informatica;R$ 261,61;R$ 144,72
+254;Pistola Cola Quente Preto XL;Ferramentas;R$ 200,04;R$ 128,23
+255;Conjunto de Facas Chef Slim V3;Utilidades Domesticas;R$ 531,66;R$ 342,75
+256;Microfone Condensador USB Silver Serie B;Informatica;R$ 287,77;R$ 166,30
+257;Jarra de Vidro Edition XL;Utilidades Domesticas;R$ 455,39;R$ 249,01
+258;Espremedor de Frutas Compacto V9;Eletroportateis;R$ 127,56;R$ 77,87
+259;Cafeteira Expresso Office Serie B;Eletroportateis;R$ 142,87;R$ 87,95
+260;Kit Chaves Precisao 32 Pecas Home Serie B;Ferramentas;R$ 292,04;R$ 171,62
+261;Forma de Bolo Silicone Gold V3;Utilidades Domesticas;R$ 403,25;R$ 247,65
+262;Ventilador de Mesa Classic Mini;Eletroportateis;R$ 334,76;R$ 191,10
+263;Martelo Unha Cabo Fibra Eco;Ferramentas;R$ 442,12;R$ 239,24
+264;Painel LED Plafon Duo V2;Iluminacao;R$ 91,23;R$ 47,64
+265;Alicate Universal Isolado Branco Serie B;Ferramentas;R$ 350,43;R$ 201,76
+266;Jogo Brocas Titaneo Duo Mini;Ferramentas;R$ 532,81;R$ 285,78
+267;Mala de Bordo Rigida Pro V2;Acessorios;R$ 168,15;R$ 95,31
+268;Lanterna Tatica Recarregavel Master Serie B;Iluminacao;R$ 331,15;R$ 184,05
+269;Pochete Esportiva Impermeavel Gold Serie A;Acessorios;R$ 390,48;R$ 197,44
+270;Ventilador de Mesa Inox V5;Eletroportateis;R$ 249,13;R$ 160,31
+271;Cafeteira Expresso Preto XL;Eletroportateis;R$ 195,52;R$ 108,98
+272;Tabua de Corte Bambu Smart XL;Utilidades Domesticas;R$ 280,12;R$ 155,32
+273;Serra Tico-Tico Slim V2;Ferramentas;R$ 189,54;R$ 117,08
+274;Air Fryer Digital Slim Serie B;Eletroportateis;R$ 91,22;R$ 56,19
+275;Maleta Ferramentas 60 Pecas Turbo 2026;Ferramentas;R$ 319,13;R$ 171,14
+276;Pochete Esportiva Impermeavel Premium V7;Acessorios;R$ 359,23;R$ 183,81
+277;Martelo Unha Cabo Fibra Edition;Ferramentas;R$ 414,66;R$ 261,29
+278;Relogio Digital Esportivo Home Mini;Acessorios;R$ 37,19;R$ 19,21
+279;Microfone Condensador USB Lite V2;Informatica;R$ 446,64;R$ 255,15
+280;Teclado Sem Fio Slim Compacto Mini;Informatica;R$ 93,59;R$ 55,59
+281;Oculos Sol Polarizado Duo XL;Acessorios;R$ 342,34;R$ 199,90
+282;Refletor LED Externo 2.0 V6;Iluminacao;R$ 470,34;R$ 275,13
+283;Lanterna Inspecao LED Max Serie A;Ferramentas;R$ 338,84;R$ 201,36
+284;Webcam Full HD Premium XL;Informatica;R$ 95,13;R$ 51,70
+285;Tabua de Corte Bambu Edition V7;Utilidades Domesticas;R$ 342,06;R$ 197,61
+286;Necessaire Organizadora Smart Serie B;Acessorios;R$ 311,65;R$ 198,29
+287;Tabua de Corte Bambu Branco Mini;Utilidades Domesticas;R$ 183,65;R$ 93,99
+288;Relogio Digital Esportivo Plus V6;Acessorios;R$ 525,10;R$ 295,31
+289;Lixeira Inox Pedal Eco Serie A;Utilidades Domesticas;R$ 371,23;R$ 204,01
+290;Cinto Social Dupla Face Silver Mini;Acessorios;R$ 286,58;R$ 141,59
+291;Mixer Vertical Max V1;Eletroportateis;R$ 176,45;R$ 100,82
+292;Conjunto de Facas Chef Master Serie B;Utilidades Domesticas;R$ 432,76;R$ 244,16
+293;Refletor LED Externo Master;Iluminacao;R$ 172,86;R$ 98,93
+294;SSD Externo Portatil Plus V8;Informatica;R$ 316,27;R$ 205,03
+295;Cafeteira Expresso Duo 2026;Eletroportateis;R$ 188,22;R$ 122,32
+296;Pasta Executiva Notebook 2.0;Acessorios;R$ 261,02;R$ 169,39
+297;Frigideira Antiaderente Standard V6;Utilidades Domesticas;R$ 478,34;R$ 279,23
+298;Necessaire Organizadora Classic 2026;Acessorios;R$ 439,10;R$ 271,50
+299;Espremedor de Frutas 2.0 Serie A;Eletroportateis;R$ 179,66;R$ 102,69
+300;Microfone Condensador USB Max V5;Informatica;R$ 329,86;R$ 211,74
+301;Luminaria Clip Leitura Inox 2026;Iluminacao;R$ 530,73;R$ 325,64
+302;Torradeira Inox Duo 2026;Eletroportateis;R$ 396,13;R$ 199,08
+303;Kit Temperos Giratorio Slim V4;Utilidades Domesticas;R$ 427,06;R$ 254,08
+304;Necessaire Organizadora Master Serie B;Acessorios;R$ 173,29;R$ 95,38
+305;Mala de Bordo Rigida Duo;Acessorios;R$ 242,37;R$ 147,23
+306;Alicate Universal Isolado Office V8;Ferramentas;R$ 203,45;R$ 97,74
+307;Kit Chaves Precisao 32 Pecas Standard Mini;Ferramentas;R$ 361,84;R$ 216,58
+308;Mini Processador Edition 2026;Eletroportateis;R$ 533,49;R$ 330,88
+309;Pasta Executiva Notebook Slim V5;Acessorios;R$ 208,84;R$ 120,76
+310;Arandela Parede Minimalista Slim Serie B;Iluminacao;R$ 427,46;R$ 208,52
+311;Serra Tico-Tico Pro;Ferramentas;R$ 513,56;R$ 260,30
+312;Bolsa Termica Fit Home V4;Acessorios;R$ 547,68;R$ 347,56
+313;Nivel Bolha Magnetico Branco XL;Ferramentas;R$ 82,97;R$ 44,91
+314;Aspirador Portatil Gold Serie B;Eletroportateis;R$ 120,15;R$ 65,77
+315;Microfone Condensador USB Silver V4;Informatica;R$ 255,95;R$ 126,82
+316;Air Fryer Digital Compacto Mini;Eletroportateis;R$ 75,04;R$ 43,59
+317;Luminaria Clip Leitura Office;Iluminacao;R$ 39,05;R$ 21,02
+318;Ferro a Vapor Silver V3;Eletroportateis;R$ 280,92;R$ 145,78
+319;Cafeteira Expresso Inox;Eletroportateis;R$ 196,28;R$ 123,61
+320;Lixeira Inox Pedal Preto Serie B;Utilidades Domesticas;R$ 546,26;R$ 275,47
+321;Painel LED Plafon Pro V3;Iluminacao;R$ 261,55;R$ 157,67
+322;Lanterna Inspecao LED Preto Mini;Ferramentas;R$ 352,18;R$ 195,53
+323;Pote Hermetico Vidro Inox 2026;Utilidades Domesticas;R$ 422,41;R$ 245,09
+324;Capa Protetora Tablet Home V6;Acessorios;R$ 442,30;R$ 230,94
+325;Kit Chaves Precisao 32 Pecas Premium Serie A;Ferramentas;R$ 344,41;R$ 207,54
+326;Microfone Condensador USB Pro Serie B;Informatica;R$ 485,95;R$ 250,23
+327;Lanterna Tatica Recarregavel Compacto V7;Iluminacao;R$ 187,10;R$ 91,54
+328;Conjunto de Facas Chef Edition;Utilidades Domesticas;R$ 159,06;R$ 93,60
+329;Mini Processador Pro XL;Eletroportateis;R$ 515,87;R$ 259,19
+330;Ring Light Mesa 10 Pol 2.0 V9;Iluminacao;R$ 386,62;R$ 235,71
+331;Air Fryer Digital Master;Eletroportateis;R$ 42,00;R$ 21,70
+332;Ferro a Vapor Turbo XL;Eletroportateis;R$ 358,61;R$ 202,68
+333;Cinto Social Dupla Face Silver V7;Acessorios;R$ 77,35;R$ 44,18
+334;Abajur Moderno Tecido Ultra;Iluminacao;R$ 194,50;R$ 110,27
+335;Escorredor de Loucas Inox Eco XL;Utilidades Domesticas;R$ 236,13;R$ 138,80
+336;Jogo Brocas Titaneo Duo V2;Ferramentas;R$ 194,64;R$ 107,90
+337;Jogo de Talheres 24 Pecas Premium;Utilidades Domesticas;R$ 511,08;R$ 255,40
+338;Painel LED Plafon Plus XL;Iluminacao;R$ 377,93;R$ 223,69
+339;Pote Hermetico Vidro Pro V3;Utilidades Domesticas;R$ 396,17;R$ 201,20
+340;SSD Externo Portatil Turbo Serie B;Informatica;R$ 168,41;R$ 91,48
+341;Nivel Bolha Magnetico Standard;Ferramentas;R$ 432,19;R$ 209,61
+342;Pasta Executiva Notebook Turbo V2;Acessorios;R$ 170,32;R$ 109,99
+343;Kit Chaves Precisao 32 Pecas Smart Mini;Ferramentas;R$ 297,95;R$ 145,82
+344;Abajur Moderno Tecido 2.0 2026;Iluminacao;R$ 166,28;R$ 82,72
+345;Luminaria Clip Leitura Standard V2;Iluminacao;R$ 152,53;R$ 86,41
+346;Air Fryer Digital Premium;Eletroportateis;R$ 277,86;R$ 151,46
+347;Escorredor de Loucas Inox Plus Serie A;Utilidades Domesticas;R$ 448,50;R$ 269,72
+348;Martelo Unha Cabo Fibra Premium V6;Ferramentas;R$ 162,76;R$ 103,47
+349;Mousepad Gamer Extra Grande Lite Serie A;Informatica;R$ 226,90;R$ 128,28
+350;Batedeira Planetaria Premium Serie A;Eletroportateis;R$ 540,33;R$ 347,00
+351;Ventilador de Mesa Max V5;Eletroportateis;R$ 203,46;R$ 116,79
+352;Aspirador Portatil Compacto XL;Eletroportateis;R$ 325,26;R$ 172,93
+353;Lampada Inteligente Wi-Fi Office XL;Iluminacao;R$ 339,62;R$ 191,50
+354;Kit Temperos Giratorio Eco V4;Utilidades Domesticas;R$ 112,44;R$ 71,79
+355;Mixer Vertical Eco XL;Eletroportateis;R$ 362,41;R$ 216,68
+356;Aspirador Portatil Pro Serie B;Eletroportateis;R$ 228,68;R$ 138,46
+357;Webcam Full HD Compacto V9;Informatica;R$ 541,20;R$ 298,40
+358;Batedeira Planetaria Silver XL;Eletroportateis;R$ 82,81;R$ 52,72
+359;Ring Light Mesa 10 Pol Silver XL;Iluminacao;R$ 271,01;R$ 164,54
+360;Refletor LED Externo Turbo V3;Iluminacao;R$ 363,07;R$ 198,61
+361;Painel LED Plafon Plus Mini;Iluminacao;R$ 376,06;R$ 188,87
+362;Mousepad Gamer Extra Grande Slim Mini;Informatica;R$ 395,77;R$ 239,44
+363;Adaptador HDMI 4K Ultra V4;Informatica;R$ 73,36;R$ 37,74
+364;Refletor LED Externo Preto;Iluminacao;R$ 119,55;R$ 66,86
+365;Mala de Bordo Rigida Eco XL;Acessorios;R$ 531,69;R$ 273,98
+366;Adaptador HDMI 4K Ultra V2;Informatica;R$ 81,47;R$ 50,29
+367;Microfone Condensador USB Silver Serie A;Informatica;R$ 55,67;R$ 34,63
+368;Hub USB-C 7 Portas Lite Serie B;Informatica;R$ 162,73;R$ 87,95
+369;Fita LED RGB 5m Gold V5;Iluminacao;R$ 168,89;R$ 109,51
+370;Ferro a Vapor Office Serie A;Eletroportateis;R$ 420,16;R$ 219,52
+371;Mala de Bordo Rigida Preto;Acessorios;R$ 41,06;R$ 25,50
+372;Escorredor de Loucas Inox Compacto V7;Utilidades Domesticas;R$ 226,60;R$ 133,05
+373;Kit Chaves Precisao 32 Pecas Master Serie A;Ferramentas;R$ 168,19;R$ 103,97
+374;Sanduicheira Grill Compacto Serie B;Eletroportateis;R$ 263,27;R$ 132,13
+375;Webcam Full HD Plus V8;Informatica;R$ 60,98;R$ 38,85
+376;Chaveiro Multifuncao Edition Mini;Acessorios;R$ 50,08;R$ 29,86
+377;Jarra de Vidro Compacto 2026;Utilidades Domesticas;R$ 176,52;R$ 98,11
+378;Jogo de Talheres 24 Pecas Classic V4;Utilidades Domesticas;R$ 368,25;R$ 207,99
+379;Arandela Parede Minimalista Plus;Iluminacao;R$ 178,98;R$ 90,09
+380;Balanca Digital Cozinha Turbo 2026;Utilidades Domesticas;R$ 359,74;R$ 221,73
+381;Ferro a Vapor Silver V6;Eletroportateis;R$ 281,94;R$ 172,79
+382;Cabo Rede Cat6 Turbo XL;Informatica;R$ 234,92;R$ 119,94
+383;Cabo Rede Cat6 Premium;Informatica;R$ 496,22;R$ 303,86
+384;Ventilador de Mesa Turbo V6;Eletroportateis;R$ 429,82;R$ 279,35
+385;Pote Hermetico Vidro Premium Serie B;Utilidades Domesticas;R$ 159,09;R$ 90,80
+386;Parafusadeira Sem Fio 12V Premium Serie A;Ferramentas;R$ 470,85;R$ 289,83
+387;Hub USB-C 7 Portas Branco V4;Informatica;R$ 340,05;R$ 209,83
+388;Alicate Universal Isolado Master;Ferramentas;R$ 397,18;R$ 214,39
+389;Painel LED Plafon Preto Serie A;Iluminacao;R$ 523,31;R$ 325,62
+390;Oculos Sol Polarizado Max V3;Acessorios;R$ 287,47;R$ 142,40
+391;Marmita Termica Dupla Premium;Utilidades Domesticas;R$ 306,02;R$ 146,93
+392;Lampada Inteligente Wi-Fi Preto XL;Iluminacao;R$ 404,12;R$ 257,10
+393;Headset USB Noise Cancel Pro V3;Informatica;R$ 337,00;R$ 214,31
+394;Mini Processador 2.0;Eletroportateis;R$ 227,30;R$ 145,50
+395;Relogio Digital Esportivo Inox XL;Acessorios;R$ 190,31;R$ 95,76
+396;Kit Temperos Giratorio Home V8;Utilidades Domesticas;R$ 369,23;R$ 188,16
+397;Pendente Industrial Metal Classic XL;Iluminacao;R$ 149,87;R$ 86,94
+398;Lixeira Inox Pedal Max Serie B;Utilidades Domesticas;R$ 389,48;R$ 195,38
+399;Parafusadeira Sem Fio 12V Silver V7;Ferramentas;R$ 473,04;R$ 289,05
+400;Fita LED RGB 5m Branco Serie A;Iluminacao;R$ 198,78;R$ 122,75
+401;Lampada Inteligente Wi-Fi Duo Serie A;Iluminacao;R$ 88,52;R$ 49,96
+402;Microfone Condensador USB Lite V4;Informatica;R$ 213,51;R$ 114,08
+403;Kit Chaves Precisao 32 Pecas Silver Serie B;Ferramentas;R$ 364,04;R$ 229,61
+404;Bolsa Termica Fit Ultra 2026;Acessorios;R$ 163,41;R$ 80,32
+405;Webcam Full HD Standard V1;Informatica;R$ 59,70;R$ 33,10
+406;Necessaire Organizadora Home Mini;Acessorios;R$ 489,01;R$ 263,92
+407;Mala de Bordo Rigida Smart Serie A;Acessorios;R$ 370,15;R$ 220,91
+408;Conjunto de Facas Chef Lite V1;Utilidades Domesticas;R$ 186,78;R$ 99,77
+409;Sanduicheira Grill Slim 2026;Eletroportateis;R$ 492,18;R$ 249,71
+410;Mini Processador Lite XL;Eletroportateis;R$ 340,83;R$ 199,15
+411;Chaveiro Multifuncao Pro V7;Acessorios;R$ 520,26;R$ 264,32
+412;Necessaire Organizadora Plus;Acessorios;R$ 205,41;R$ 132,62
+413;Chaveiro Multifuncao Eco Serie B;Acessorios;R$ 511,57;R$ 292,53
+414;Nivel Bolha Magnetico Max V4;Ferramentas;R$ 84,30;R$ 46,09
+415;Arandela Parede Minimalista Preto;Iluminacao;R$ 220,73;R$ 122,00
+416;Carregador GaN 65W Duo Serie A;Informatica;R$ 282,27;R$ 140,14
+417;Escorredor de Loucas Inox Duo V5;Utilidades Domesticas;R$ 538,08;R$ 301,60
+418;Torradeira Inox Edition Mini;Eletroportateis;R$ 286,78;R$ 169,88
+419;Panela Eletrica de Arroz Eco Mini;Eletroportateis;R$ 130,11;R$ 82,04
+420;Hub USB-C 7 Portas Office V1;Informatica;R$ 170,50;R$ 95,32

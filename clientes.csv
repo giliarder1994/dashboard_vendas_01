@@ -1,0 +1,321 @@
+id_cliente;nome_cliente;segmento;estado;data_cadastro
+1;Mercado Horizonte Ltda;Varejo;RJ;15/01/2025
+2;Atacado Guanabara SA;Atacado;SP;03/02/2025
+3;Loja Ponto Certo;Varejo;MG;18/02/2025
+4;Comercio Serra Azul;Varejo;PR;10/03/2025
+5;Distribuidora Norte Sul;Atacado;BA;22/03/2025
+6;E-commerce Viva Mais;E-commerce;SP;05/04/2025
+7;Mercadinho Estrela;Varejo;RJ;19/04/2025
+8;Rede Sol Nascente;Atacado;RS;02/05/2025
+9;Shop Casa & Estilo;E-commerce;SC;14/05/2025
+10;Emporio Central Carioca;Varejo;RJ;01/06/2025
+11;Comercio Guanabara Eireli;Varejo;RJ;14/04/2024
+12;Hiper Viva Mais Comercial;Varejo;RJ;26/08/2024
+13;Mega Real Ltda;Varejo;BA;19/12/2025
+14;Hiper Ipanema EPP;Varejo;SP;09/06/2026
+15;Mercado Alvorada Comercial;Varejo;RJ;20/02/2026
+16;Supermercado Estrela SA;Varejo;SP;18/12/2024
+17;Grupo Vitoria Ltda;Atacado;MG;22/01/2025
+18;Loja Vale Verde Eireli;E-commerce;MG;01/06/2026
+19;Armazem Ouro Preto EPP;Atacado;RJ;21/08/2024
+20;Emporio Viva Mais EPP;E-commerce;SP;09/04/2025
+21;Armazem Alvorada Brasil;Varejo;PR;19/12/2025
+22;Loja Real ME;Varejo;SP;18/04/2025
+23;Bazar Brasil EPP;Atacado;SC;05/03/2026
+24;Atacado Progresso Ltda;Atacado;SP;08/03/2024
+25;Mercadinho Ouro Preto Brasil;Varejo;MG;24/06/2026
+26;Ponto Carioca Eireli;Varejo;BA;05/07/2025
+27;Shop Monte Carlo Comercial;E-commerce;SP;12/08/2024
+28;Distribuidora Cerrado;Varejo;RJ;22/04/2024
+29;Distribuidora Alvorada Comercial;Atacado;SP;02/09/2025
+30;Ponto Pantanal Eireli;E-commerce;SC;12/01/2024
+31;Comercio Litoral Eireli;Atacado;SP;27/10/2024
+32;Casa Alvorada;Varejo;BA;06/01/2026
+33;Shop Cerrado ME;E-commerce;RJ;02/10/2025
+34;Emporio Cerrado EPP;Varejo;BA;06/07/2025
+35;Mega Horizonte Brasil;Varejo;RJ;06/01/2025
+36;Emporio Uniao Ltda;Varejo;MG;21/03/2024
+37;Loja Amazonia SA;E-commerce;MG;08/05/2024
+38;Distribuidora Nordeste ME;Atacado;SC;09/03/2025
+39;Mercadinho Litoral EPP;Atacado;SP;18/11/2025
+40;Armazem Mineiro;Varejo;SP;12/12/2024
+41;Mercado Monte Carlo EPP;Varejo;RJ;25/12/2025
+42;Atacado Progresso SA;E-commerce;SC;13/03/2024
+43;Mega Uniao Eireli;Atacado;RJ;15/05/2024
+44;Express Ouro Preto;Varejo;SP;20/02/2025
+45;Mercadinho Estrela SA;Atacado;SP;24/02/2025
+46;Ponto Serra Azul SA;Varejo;BA;30/03/2026
+47;Comercio Uniao EPP;Varejo;SP;08/03/2025
+48;E-commerce Brasil;Atacado;ES;29/03/2025
+49;Hiper Estrela Ltda;Atacado;MG;16/01/2024
+50;Loja Uniao ME;Varejo;MG;04/06/2026
+51;Bazar Serra Azul ME;Varejo;CE;28/09/2024
+52;Ponto Sulista Comercial;Atacado;BA;13/03/2026
+53;Hiper Amazonia ME;Varejo;RJ;29/02/2024
+54;Express Litoral Ltda;Atacado;RJ;21/08/2025
+55;Central Cerrado ME;Varejo;MG;21/05/2026
+56;E-commerce Norte Sul SA;E-commerce;SP;02/05/2024
+57;Express Uniao Ltda;Varejo;SP;20/08/2025
+58;Express Pantanal Brasil;E-commerce;RJ;03/01/2026
+59;Supermercado Uniao Eireli;Varejo;PR;03/11/2024
+60;Ponto Planalto SA;Varejo;PR;30/07/2025
+61;Comercio Norte Sul EPP;Varejo;RJ;23/12/2024
+62;Loja Uniao Brasil;Varejo;SP;10/07/2025
+63;Emporio Primavera Ltda;Atacado;MG;10/11/2025
+64;Comercio Casa & Estilo Eireli;Varejo;RJ;20/07/2025
+65;Distribuidora Brasil Eireli;Atacado;BA;27/07/2024
+66;Shop Cerrado;E-commerce;ES;22/02/2024
+67;Loja Paulista Eireli;Varejo;SP;13/05/2024
+68;Shop Alvorada;E-commerce;SP;10/01/2024
+69;Comercio Norte Sul ME;Varejo;RS;19/08/2025
+70;Hiper Carioca Comercial;Varejo;SP;26/03/2026
+71;Atacado Santa Cruz EPP;Atacado;PR;28/12/2024
+72;Hiper Ipanema ME;E-commerce;SP;15/06/2024
+73;E-commerce Ipanema Ltda;Atacado;ES;12/03/2026
+74;Casa Uniao Eireli;Varejo;BA;26/01/2025
+75;Atacado Nordeste EPP;Atacado;ES;24/12/2024
+76;Emporio Progresso EPP;Varejo;RJ;02/12/2024
+77;Shop Norte Sul Eireli;E-commerce;MG;26/11/2025
+78;Hiper Bela Vista Ltda;Varejo;PE;01/07/2024
+79;Express Vitoria Ltda;Varejo;SP;16/01/2026
+80;Supermercado Paulista SA;Varejo;MG;17/09/2024
+81;Atacado Paulista Ltda;Atacado;RS;04/12/2025
+82;Mercadinho Sao Jose Comercial;Varejo;PR;04/12/2024
+83;Grupo Planalto SA;Atacado;SP;12/11/2024
+84;Casa Planalto Comercial;Atacado;MG;15/07/2024
+85;Casa Dom Pedro ME;Varejo;SP;15/07/2025
+86;Mercado Atlantica Eireli;Varejo;RS;13/09/2025
+87;Supermercado Gaucho;Varejo;RJ;29/04/2025
+88;E-commerce Viva Mais Eireli;E-commerce;PR;09/12/2024
+89;Loja Uniao Eireli;Varejo;RJ;26/01/2024
+90;Atacado Uniao;Atacado;BA;11/04/2025
+91;Casa Ouro Preto EPP;Atacado;SP;13/02/2025
+92;Rede Carioca Ltda;E-commerce;SC;25/06/2026
+93;Comercio Paulista EPP;Varejo;GO;14/06/2025
+94;Ponto Serra Azul EPP;E-commerce;RJ;16/05/2024
+95;Ponto Pantanal Brasil;E-commerce;SC;19/09/2025
+96;Mega Paulista;E-commerce;BA;01/05/2025
+97;Ponto Vitoria EPP;E-commerce;SP;07/03/2026
+98;Mega Amazonia EPP;Varejo;RJ;19/10/2024
+99;Rede Brasil Brasil;Atacado;MG;21/05/2024
+100;Distribuidora Progresso Comercial;Atacado;BA;06/03/2024
+101;Casa Ipanema Brasil;Varejo;SP;30/07/2024
+102;Casa Dom Pedro Ltda;E-commerce;BA;24/01/2025
+103;Central Horizonte Brasil;Varejo;SP;05/05/2026
+104;Casa Litoral EPP;Varejo;SP;12/05/2025
+105;Mercado Dom Pedro Brasil;Atacado;RS;11/01/2026
+106;E-commerce Gaucho ME;E-commerce;MG;07/02/2025
+107;Express Ouro Preto Ltda;Varejo;SP;06/06/2026
+108;Ponto Boa Vista Ltda;Varejo;SP;10/04/2025
+109;Supermercado Bela Vista Comercial;Varejo;GO;07/03/2025
+110;Shop Viva Mais;Varejo;MG;24/12/2024
+111;Rede Norte Sul Ltda;Atacado;GO;23/07/2024
+112;Mercado Primavera ME;Varejo;SP;27/04/2024
+113;Express Nova Era;Atacado;BA;20/06/2024
+114;Grupo Real SA;Atacado;RJ;14/11/2024
+115;Comercio Monte Carlo Ltda;E-commerce;MG;19/01/2025
+116;Bazar Imperial SA;Varejo;RS;05/09/2024
+117;Comercio Atlantica SA;Atacado;MG;12/02/2024
+118;Armazem Litoral Comercial;Atacado;RJ;25/10/2025
+119;Supermercado Horizonte Comercial;E-commerce;RJ;05/01/2025
+120;Ponto Carioca Comercial;Varejo;MG;28/10/2025
+121;Shop Primavera;E-commerce;RS;29/08/2025
+122;Shop Planalto EPP;E-commerce;RJ;21/06/2026
+123;Ponto Uniao;Varejo;PR;10/12/2024
+124;Mercado Amazonia Brasil;Varejo;RJ;27/03/2026
+125;Shop Bela Vista Eireli;E-commerce;BA;09/10/2024
+126;Hiper Horizonte EPP;Varejo;BA;15/05/2025
+127;Hiper Uniao;Varejo;MG;22/03/2026
+128;Mercado Viva Mais Eireli;Varejo;PR;09/11/2024
+129;Express Sao Jose;Varejo;SP;02/02/2026
+130;Hiper Bela Vista Brasil;Atacado;SP;14/09/2024
+131;Rede Sol Nascente EPP;Atacado;BA;19/02/2026
+132;E-commerce Imperial EPP;E-commerce;SP;26/08/2025
+133;Mega Real Eireli;E-commerce;RS;30/10/2024
+134;Rede Sao Jose ME;Atacado;BA;09/05/2024
+135;Shop Ponto Certo Ltda;E-commerce;PR;09/05/2024
+136;Central Estrela Ltda;Varejo;SP;27/03/2025
+137;Supermercado Boa Vista Ltda;Varejo;SC;26/04/2024
+138;Loja Maracana;Varejo;PR;24/02/2024
+139;Distribuidora Carioca Eireli;Varejo;SP;25/07/2025
+140;Casa Real EPP;Atacado;SP;29/03/2025
+141;Emporio Monte Carlo Comercial;Varejo;PR;16/09/2025
+142;Comercio Nova Era EPP;Varejo;RJ;02/09/2024
+143;E-commerce Vale Verde SA;Atacado;SP;06/12/2025
+144;Grupo Nordeste Eireli;Varejo;SP;16/10/2024
+145;Ponto Norte Sul EPP;E-commerce;RS;02/10/2025
+146;Express Imperial Comercial;Varejo;SP;01/06/2024
+147;Shop Carioca SA;Varejo;RS;01/09/2025
+148;Express Sulista;Varejo;PR;17/12/2025
+149;Bazar Brasil;Varejo;MG;29/06/2026
+150;Casa Planalto Eireli;Varejo;SP;21/11/2025
+151;Express Monte Carlo Ltda;E-commerce;PR;02/10/2024
+152;Express Ponto Certo ME;Varejo;PR;11/10/2024
+153;E-commerce Monte Carlo Comercial;E-commerce;MG;03/04/2024
+154;Central Santa Cruz Comercial;Varejo;PR;28/05/2026
+155;E-commerce Bela Vista Comercial;E-commerce;SP;14/02/2025
+156;Hiper Ponto Certo;Varejo;SP;28/04/2024
+157;Bazar Cerrado Ltda;Atacado;MG;27/02/2025
+158;Atacado Imperial Brasil;Atacado;MG;28/03/2025
+159;Atacado Nova Era Eireli;Atacado;ES;24/03/2025
+160;Central Sol Nascente Ltda;E-commerce;MG;02/09/2024
+161;E-commerce Atlantica Ltda;E-commerce;RJ;11/05/2026
+162;Comercio Gaucho SA;Varejo;RJ;03/01/2026
+163;Emporio Cerrado Eireli;Varejo;MG;28/04/2025
+164;Rede Gaucho ME;Atacado;ES;04/06/2025
+165;Distribuidora Norte Sul Eireli;Atacado;SC;14/12/2024
+166;Mega Brasil Ltda;Varejo;SP;24/08/2025
+167;Express Amazonia ME;Varejo;MG;06/12/2024
+168;Hiper Litoral Comercial;Varejo;SP;12/07/2024
+169;Rede Ouro Preto Comercial;Atacado;RS;14/02/2024
+170;Supermercado Nordeste Comercial;Varejo;PR;20/04/2026
+171;Distribuidora Amazonia Ltda;Varejo;PE;05/12/2024
+172;Comercio Mineiro SA;Varejo;SP;09/01/2026
+173;Distribuidora Ipanema ME;Varejo;RS;28/09/2024
+174;Supermercado Primavera Comercial;Varejo;SC;22/05/2026
+175;Hiper Dom Pedro Brasil;Varejo;SC;14/05/2025
+176;Hiper Ponto Certo SA;Varejo;PR;21/10/2024
+177;Rede Viva Mais Comercial;E-commerce;BA;21/12/2025
+178;Comercio Mineiro ME;Atacado;ES;17/02/2024
+179;Supermercado Serra Azul Eireli;Varejo;SP;07/09/2024
+180;Mega Ipanema ME;Varejo;RJ;10/06/2026
+181;Bazar Primavera EPP;Varejo;MG;25/08/2024
+182;Ponto Vitoria;Varejo;RJ;03/04/2026
+183;Ponto Sulista ME;Varejo;GO;24/08/2025
+184;Emporio Paulista Eireli;Varejo;SP;28/01/2025
+185;Central Estrela EPP;Varejo;SP;29/10/2024
+186;Emporio Guanabara Comercial;Varejo;MG;03/12/2025
+187;Atacado Real;Atacado;ES;05/03/2026
+188;Rede Real Brasil;Atacado;RJ;13/09/2024
+189;Distribuidora Estrela Ltda;Atacado;SP;16/08/2025
+190;Armazem Casa & Estilo SA;E-commerce;SP;01/03/2025
+191;E-commerce Imperial ME;E-commerce;SC;09/01/2025
+192;Mega Cerrado Eireli;E-commerce;SP;24/04/2026
+193;Central Sulista Brasil;E-commerce;SP;18/03/2024
+194;Distribuidora Progresso Comercial;E-commerce;RS;09/01/2025
+195;Loja Maracana Ltda;Varejo;RJ;12/01/2025
+196;Shop Monte Carlo Comercial;E-commerce;GO;20/04/2024
+197;Rede Nordeste Ltda;Atacado;GO;01/12/2024
+198;Grupo Progresso SA;Atacado;SP;18/12/2025
+199;Emporio Ipanema SA;Varejo;GO;07/11/2024
+200;Central Sol Nascente SA;Varejo;MG;01/02/2025
+201;Ponto Sao Jose Comercial;Varejo;BA;25/06/2026
+202;Casa Estrela;Varejo;GO;13/10/2024
+203;Atacado Sao Jose EPP;Atacado;GO;25/05/2026
+204;Armazem Estrela Brasil;Varejo;PE;02/01/2025
+205;Atacado Maracana Eireli;Atacado;RJ;18/05/2026
+206;Ponto Viva Mais EPP;Varejo;MG;22/01/2024
+207;Atacado Bela Vista EPP;E-commerce;RS;29/07/2024
+208;Loja Vale Verde EPP;Varejo;RS;26/08/2024
+209;Supermercado Carioca Ltda;Varejo;CE;13/05/2024
+210;Hiper Vitoria ME;Varejo;SC;14/05/2024
+211;Mercado Santa Cruz EPP;Varejo;RJ;28/09/2024
+212;Atacado Casa & Estilo Comercial;Atacado;BA;02/05/2025
+213;Ponto Sao Jose SA;Varejo;SP;21/09/2025
+214;Atacado Pantanal Eireli;Atacado;PE;03/03/2024
+215;Central Maracana Comercial;Atacado;MG;30/03/2025
+216;Loja Viva Mais Brasil;Varejo;RJ;08/10/2024
+217;Grupo Monte Carlo Brasil;Atacado;MG;28/10/2024
+218;Ponto Cerrado Comercial;Varejo;BA;23/05/2026
+219;Hiper Nova Era Comercial;Varejo;SP;13/12/2024
+220;Ponto Maracana Comercial;Atacado;SP;16/11/2024
+221;Shop Sao Jose ME;E-commerce;SP;03/04/2024
+222;Loja Viva Mais Comercial;Varejo;BA;11/04/2026
+223;Distribuidora Vale Verde Ltda;Atacado;MG;03/12/2024
+224;Comercio Ipanema Brasil;E-commerce;GO;09/03/2025
+225;Atacado Sulista Eireli;Atacado;MG;05/08/2024
+226;Distribuidora Nordeste EPP;Atacado;SP;23/07/2025
+227;Armazem Sol Nascente Eireli;Varejo;RS;15/05/2026
+228;Hiper Primavera Ltda;Varejo;PR;11/12/2025
+229;Shop Guanabara ME;E-commerce;BA;13/12/2024
+230;Armazem Horizonte ME;E-commerce;MG;14/02/2025
+231;Loja Carioca Ltda;Varejo;MG;20/01/2025
+232;Casa Gaucho Brasil;Varejo;SP;28/11/2024
+233;Express Real SA;E-commerce;RJ;11/02/2026
+234;Grupo Serra Azul SA;Atacado;PR;12/05/2025
+235;Grupo Mineiro Comercial;Atacado;BA;26/04/2024
+236;Armazem Paulista SA;Varejo;PR;13/05/2025
+237;Mega Atlantica Ltda;Varejo;CE;26/02/2024
+238;Mercado Nova Era Eireli;E-commerce;BA;21/02/2026
+239;Shop Sulista Brasil;Varejo;MG;16/03/2025
+240;E-commerce Casa & Estilo Comercial;E-commerce;SP;26/07/2025
+241;Armazem Norte Sul Comercial;E-commerce;RJ;20/01/2024
+242;Ponto Norte Sul Brasil;Varejo;MG;27/12/2025
+243;Casa Sulista SA;Varejo;PE;24/06/2024
+244;Grupo Gaucho Brasil;Varejo;SC;06/09/2024
+245;Casa Monte Carlo Comercial;Varejo;SP;13/11/2024
+246;Supermercado Progresso Brasil;Atacado;RJ;10/10/2025
+247;Comercio Pantanal EPP;E-commerce;SP;14/01/2026
+248;Distribuidora Uniao SA;Varejo;RJ;08/09/2025
+249;Distribuidora Norte Sul ME;E-commerce;PR;20/04/2025
+250;Express Monte Carlo;Atacado;SC;20/10/2025
+251;Grupo Planalto Brasil;Atacado;RJ;28/03/2025
+252;Emporio Brasil Ltda;Varejo;RJ;17/04/2025
+253;Ponto Ponto Certo Ltda;Varejo;SP;22/10/2025
+254;Loja Primavera Comercial;Varejo;MG;21/03/2026
+255;Atacado Mineiro EPP;Atacado;SP;03/06/2024
+256;Atacado Mineiro SA;Atacado;RS;01/01/2026
+257;Loja Cerrado ME;Varejo;BA;25/03/2025
+258;Mega Pantanal ME;Varejo;ES;31/01/2025
+259;Casa Bela Vista Ltda;Atacado;PR;08/03/2024
+260;Supermercado Estrela Comercial;Varejo;BA;03/11/2025
+261;Grupo Carioca Brasil;Varejo;PR;24/12/2024
+262;Emporio Maracana ME;Varejo;GO;13/11/2024
+263;Hiper Dom Pedro Brasil;E-commerce;PR;28/04/2026
+264;Mega Viva Mais Comercial;Varejo;RJ;12/11/2024
+265;E-commerce Nova Era Brasil;E-commerce;MG;19/08/2024
+266;Distribuidora Carioca SA;Atacado;RS;03/06/2025
+267;Hiper Pantanal Ltda;Atacado;SC;24/09/2025
+268;Distribuidora Real Comercial;Atacado;RJ;10/12/2025
+269;Grupo Alvorada;Varejo;SP;06/01/2026
+270;Rede Mineiro Eireli;Atacado;RS;27/08/2024
+271;Hiper Uniao Eireli;E-commerce;RS;05/05/2026
+272;Mercadinho Sao Jose;Varejo;SP;26/01/2025
+273;Mega Pantanal Comercial;E-commerce;RS;31/03/2026
+274;Grupo Casa & Estilo Eireli;Varejo;MG;15/01/2025
+275;Hiper Estrela SA;Varejo;BA;06/10/2024
+276;Ponto Cerrado ME;E-commerce;RJ;15/08/2024
+277;Ponto Santa Cruz Ltda;Varejo;SP;17/01/2025
+278;Rede Dom Pedro SA;Atacado;RJ;11/04/2024
+279;Supermercado Carioca ME;Varejo;ES;28/04/2025
+280;Distribuidora Nordeste;Atacado;ES;20/01/2024
+281;Shop Nova Era ME;E-commerce;BA;24/06/2025
+282;Casa Sol Nascente Eireli;Varejo;RJ;01/09/2024
+283;Casa Primavera;Varejo;RS;26/05/2025
+284;Grupo Litoral Ltda;Atacado;MG;05/01/2026
+285;Distribuidora Sulista Comercial;Varejo;SP;07/08/2025
+286;Casa Boa Vista SA;Varejo;SP;22/06/2025
+287;Hiper Cerrado Ltda;Varejo;SP;12/10/2025
+288;Bazar Sao Jose Eireli;Atacado;SP;10/03/2024
+289;Armazem Uniao SA;Atacado;BA;06/12/2024
+290;Distribuidora Ponto Certo Brasil;Atacado;RS;28/06/2024
+291;Ponto Nordeste ME;E-commerce;RJ;05/03/2026
+292;Ponto Ponto Certo Eireli;Varejo;RS;26/06/2026
+293;Atacado Planalto Eireli;Atacado;CE;10/07/2025
+294;Central Vitoria Ltda;Atacado;RJ;31/12/2024
+295;Atacado Bela Vista Eireli;Varejo;SP;29/06/2026
+296;Bazar Mineiro Comercial;Varejo;RJ;09/12/2025
+297;Central Sao Jose Eireli;E-commerce;BA;21/03/2024
+298;Casa Real ME;Varejo;SP;22/03/2024
+299;Supermercado Sulista Eireli;Varejo;BA;19/06/2024
+300;Ponto Santa Cruz;Varejo;SC;27/12/2024
+301;Grupo Paulista Eireli;Atacado;RS;28/02/2024
+302;Loja Maracana Brasil;Varejo;BA;12/06/2024
+303;Mercado Carioca;Varejo;RJ;08/03/2026
+304;Armazem Sao Jose Comercial;E-commerce;RJ;06/06/2024
+305;Ponto Sao Jose Brasil;Varejo;RJ;20/05/2024
+306;Mega Sao Jose Comercial;Varejo;SP;26/04/2024
+307;Mercado Boa Vista;Varejo;ES;30/04/2024
+308;Shop Vitoria;Atacado;MG;11/12/2025
+309;Central Imperial SA;Varejo;RJ;25/06/2024
+310;Ponto Viva Mais Brasil;Atacado;BA;17/07/2025
+311;Hiper Sulista Eireli;E-commerce;BA;18/12/2025
+312;E-commerce Sao Jose EPP;Varejo;RJ;22/05/2024
+313;Rede Amazonia Ltda;Atacado;MG;23/04/2025
+314;Hiper Casa & Estilo SA;Varejo;SP;04/01/2026
+315;Central Pantanal Comercial;Atacado;RS;16/03/2024
+316;Distribuidora Planalto SA;Atacado;PR;18/12/2024
+317;Distribuidora Vale Verde ME;Atacado;RJ;29/05/2025
+318;Atacado Sol Nascente ME;Atacado;RJ;27/12/2025
+319;Rede Santa Cruz Eireli;Atacado;SP;12/10/2025
+320;Hiper Brasil ME;Varejo;MG;05/04/2024
