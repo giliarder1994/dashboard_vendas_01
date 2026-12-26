@@ -30,28 +30,28 @@ Visão executiva consolidada para acompanhamento rápido dos resultados da opera
 * **Visuais:** Evolução mensal do faturamento líquido, receita por categoria, distribuição de vendas por status (*Pago*, *Atrasado* e *Pendente*) e faturamento por estado.
 * **Filtros interativos:** Mês, Categoria e Estado.
 
-> `![Visão Geral](./assets/pagina-1-visao-geral.jpeg)`
+> `![Visão Geral](assets/pagina-1-visao-geral.jpeg)`
 
 ### 2. Análise Comercial
 Detalhamento da performance de vendas, descontos e rentabilidade do mix de produtos.
 * **KPIs:** Faturamento Bruto (`R$ 2,56 Mi`), Faturamento Líquido (`R$ 2,47 Mi`), Descontos Concedidos (`R$ 93,80 Mil`) e Lucro Bruto (`R$ 1,00 Mi`).
 * **Visuais:** Quantidade vendida por produto, faturamento líquido por categoria, lucro bruto por categoria e tabela analítica detalhada (produto, categoria, quantidade, faturamento líquido, custo total, lucro bruto e margem %).
 
-> `![Análise Comercial](./assets/pagina-2-analise-comercial.jpeg)`
+> `![Análise Comercial](assets/pagina-2-analise-comercial.jpeg)`
 
 ### 3. Clientes e Distribuição
 Análise do perfil da base de clientes e concentração de receita por segmento e região.
 * **KPIs:** Total de Vendas (`450`), Faturamento Líquido (`R$ 2,47 Mi`), Total de Clientes (`243`) e Ticket Médio (`R$ 5,48 Mil`).
 * **Visuais:** Total de clientes por segmento (*Varejo*, *Atacado* e *E-commerce*), faturamento líquido por estado e por segmento, e tabela detalhada de clientes com total de vendas e receita líquida.
 
-> `![Clientes e Distribuição](./assets/pagina-3-clientes-distribuicao.jpeg)`
+> `![Clientes e Distribuição](assets/pagina-3-clientes-distribuicao.jpeg)`
 
 ### 4. Situação dos Pagamentos
 Acompanhamento financeiro voltado ao controle de recebimentos e atrasos.
 * **KPIs:** Vendas Pagas (`332`), Vendas Pendentes (`50`), Vendas Atrasadas (`68`) e Percentual de Vendas Pagas (`73,8%`).
 * **Visuais:** Total de vendas e faturamento líquido por status de pagamento, ranking de vendas atrasadas por estado e tabela detalhada com ID da venda, data, cliente, produto, estado, receita líquida e status.
 
-> `![Situação dos Pagamentos](./assets/pagina-4-situacao-pagamentos.jpeg)`
+> `![Situação dos Pagamentos](assets/pagina-4-situacao-pagamentos.jpeg)`
 
 
 ---
